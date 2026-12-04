@@ -29,6 +29,7 @@ jobs:
       - name: Build Snapshot Release for Linux
         run: /usr/bin/env CC=$(pwd)/.ci/zcc goreleaser release --clean --snapshot
         env:
+          BUILD_DEBS: "true"
           WFX_STATIC_LDFLAGS: "-linkmode external -extldflags '-static -Wl,--strip-all'"
       - name: Verify Linux binaries are stripped
         run: |

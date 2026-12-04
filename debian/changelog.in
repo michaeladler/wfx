@@ -1,0 +1,5 @@
+wfx (@VERSION@) unstable; urgency=medium
+
+  * Package upstream release @UPSTREAM_VERSION@.
+
+ -- Michael Adler <michael.adler@siemens.com>  @DATE@

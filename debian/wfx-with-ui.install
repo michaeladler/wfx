@@ -1,0 +1,11 @@
+# SPDX-FileCopyrightText: 2026 Siemens AG
+#
+# SPDX-License-Identifier: Apache-2.0
+wfx-with-ui/usr/bin/wfx usr/bin/
+common/usr/share/bash-completion/completions/wfx usr/share/bash-completion/completions/
+common/usr/share/zsh/vendor-completions/_wfx usr/share/zsh/vendor-completions/
+common/usr/share/fish/completions/wfx.fish usr/share/fish/completions/
+common/usr/share/man/man1/*.1.gz usr/share/man/man1/
+common/usr/lib/systemd/system/wfx.service usr/lib/systemd/system/
+common/usr/lib/systemd/system/wfx@.service usr/lib/systemd/system/
+common/usr/lib/systemd/system/wfx@.socket usr/lib/systemd/system/

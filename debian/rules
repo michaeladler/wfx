@@ -1,0 +1,21 @@
+#!/usr/bin/make -f
+# SPDX-FileCopyrightText: 2026 Siemens AG
+#
+# SPDX-License-Identifier: Apache-2.0
+
+%:
+	dh $@ --buildsystem=none
+
+override_dh_auto_install:
+	install -d debian/tmp
+	cp -a debian/payload/. debian/tmp/
+
+# GoReleaser artifacts are already stripped and contain no debug sections.
+override_dh_dwz:
+
+override_dh_strip:
+
+# Payload executables are statically linked; shared-library metadata is unnecessary.
+override_dh_makeshlibs:
+
+override_dh_shlibdeps:

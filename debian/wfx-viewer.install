@@ -1,0 +1,8 @@
+# SPDX-FileCopyrightText: 2026 Siemens AG
+#
+# SPDX-License-Identifier: Apache-2.0
+wfx-viewer/usr/bin/wfx-viewer usr/bin/
+wfx-viewer/usr/share/bash-completion/completions/wfx-viewer usr/share/bash-completion/completions/
+wfx-viewer/usr/share/zsh/vendor-completions/_wfx-viewer usr/share/zsh/vendor-completions/
+wfx-viewer/usr/share/fish/completions/wfx-viewer.fish usr/share/fish/completions/
+wfx-viewer/usr/share/man/man1/*.1.gz usr/share/man/man1/

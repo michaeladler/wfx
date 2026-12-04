@@ -1,0 +1,8 @@
+# SPDX-FileCopyrightText: 2026 Siemens AG
+#
+# SPDX-License-Identifier: Apache-2.0
+wfxctl/usr/bin/wfxctl usr/bin/
+wfxctl/usr/share/bash-completion/completions/wfxctl usr/share/bash-completion/completions/
+wfxctl/usr/share/zsh/vendor-completions/_wfxctl usr/share/zsh/vendor-completions/
+wfxctl/usr/share/fish/completions/wfxctl.fish usr/share/fish/completions/
+wfxctl/usr/share/man/man1/*.1.gz usr/share/man/man1/

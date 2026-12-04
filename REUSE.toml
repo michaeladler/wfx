@@ -102,3 +102,21 @@ path = ".github/**"
 precedence = "override"
 SPDX-FileCopyrightText = "2026 Siemens AG"
 SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = "debian/copyright"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Siemens AG"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = "debian/changelog.in"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Siemens AG"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = "debian/*.lintian-overrides"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Siemens AG"
+SPDX-License-Identifier = "Apache-2.0"

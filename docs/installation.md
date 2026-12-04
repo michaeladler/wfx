@@ -1,6 +1,6 @@
 # Build and Installation
 
-Pre-built binaries, as well as Debian and RPM packages, are available [here](https://github.com/siemens/wfx/releases) for Linux, specifically [x86_64](https://go.dev/wiki/MinimumRequirements#amd64) and [arm64](https://go.dev/wiki/MinimumRequirements#arm64) architectures.
+Pre-built binaries and Debian packages are available [here](https://github.com/siemens/wfx/releases) for Linux, specifically [x86_64](https://go.dev/wiki/MinimumRequirements#amd64) and [arm64](https://go.dev/wiki/MinimumRequirements#arm64) architectures.
 
 To start a container hosting wfx, follow these commands:
 

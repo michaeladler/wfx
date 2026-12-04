@@ -1,0 +1,49 @@
+# SPDX-FileCopyrightText: 2026 Siemens AG
+#
+# SPDX-License-Identifier: Apache-2.0
+Source: wfx
+Section: net
+Priority: optional
+Maintainer: Michael Adler <michael.adler@siemens.com>
+Build-Depends: debhelper-compat (= 13), debhelper (>= 13.11.6)
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://github.com/siemens/wfx
+
+Package: wfx
+Architecture: any
+Depends: adduser, ${misc:Depends}
+Recommends: bash-completion
+Conflicts: wfx-with-ui
+Replaces: wfx-with-ui
+Description: lightweight, general-purpose workflow executor
+ wfx runs workflows and jobs and exposes a REST API for managing them.
+ It supports SQLite, PostgreSQL and MySQL storage backends.
+
+Package: wfx-with-ui
+Architecture: any
+Depends: adduser, ${misc:Depends}
+Recommends: bash-completion
+Provides: wfx
+Conflicts: wfx
+Replaces: wfx
+Description: lightweight, general-purpose workflow executor with Web UI
+ This variant embeds a web interface in the workflow executor.
+ It provides the same REST API and workflow features as wfx.
+
+Package: wfxctl
+Architecture: any
+Depends: ${misc:Depends}
+Recommends: bash-completion
+Description: command-line client for WFX workflow executor
+ wfxctl manages workflows and jobs through the WFX REST API.
+ It includes diagnostic commands, health checks and output filtering.
+
+Package: wfx-viewer
+Section: utils
+Architecture: any
+Depends: ${misc:Depends}
+Recommends: bash-completion
+Description: viewer for WFX workflow definitions
+ wfx-viewer converts workflow definitions into Mermaid, PlantUML, smcat or SVG.
+ Generated diagrams can be written to standard output or a file.

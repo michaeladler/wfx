@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Replace nfpm-generated Debian packages with debhelper packaging for Debian-native metadata, maintainer scripts, and systemd lifecycle handling; start the packaged service on install with its API bound to localhost. Stop publishing RPM packages.
 - Strip Linux release binaries after cgo linking to remove lingering debug information and symbols
 
 ### Fixed

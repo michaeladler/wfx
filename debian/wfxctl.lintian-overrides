@@ -1,0 +1,2 @@
+# Upstream release binaries are deliberately static and self-contained.
+wfxctl: statically-linked-binary [usr/bin/wfxctl]

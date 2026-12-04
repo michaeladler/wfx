@@ -9,7 +9,7 @@ Wants=network-online.target
 
 [Service]
 Type=simple
-ExecStart=/usr/bin/wfx
+ExecStart=/usr/bin/wfx --client-host=http://127.0.0.1:8080
 Restart=always
 RestartSec=3
 User=wfx

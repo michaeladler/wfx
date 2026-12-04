@@ -1,0 +1,2 @@
+# Upstream release binaries are deliberately static and self-contained.
+wfx-with-ui: statically-linked-binary [usr/bin/wfx]

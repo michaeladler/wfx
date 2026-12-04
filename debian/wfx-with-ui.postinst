@@ -1,0 +1,22 @@
+#!/bin/sh
+# SPDX-FileCopyrightText: 2026 Siemens AG
+#
+# SPDX-License-Identifier: Apache-2.0
+set -e
+
+if [ "$1" = configure ]; then
+	getent group wfx >/dev/null || addgroup --system --quiet wfx
+	created_user=false
+	if ! getent passwd wfx >/dev/null; then
+		adduser --system --ingroup wfx --quiet --shell /usr/sbin/nologin \
+			--home /var/lib/wfx --no-create-home wfx
+		created_user=true
+	fi
+	install -d -o wfx -g wfx -m 0750 /var/lib/wfx
+	if [ "$created_user" = true ]; then
+		# nfpm's postremove deletes wfx during upgrades, leaving data owned by the old UID.
+		chown -Rh wfx:wfx /var/lib/wfx
+	fi
+fi
+
+#DEBHELPER#

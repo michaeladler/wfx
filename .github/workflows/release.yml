@@ -58,7 +58,7 @@ jobs:
 
       - name: Setup build
         run: sudo .ci/setup-build.sh
-      - name: Run GoReleaser
+      - name: Build and release
         run: |
           export CC="$(pwd)/.ci/zcc"
           if [[ "${GITHUB_REF}" == refs/tags/v* ]]; then
@@ -67,9 +67,9 @@ jobs:
             goreleaser release --clean --snapshot --skip=publish,sign
           fi
         env:
+          BUILD_DEBS: "true"
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           WFX_STATIC_LDFLAGS: "-linkmode external -extldflags '-static -Wl,--strip-all'"
-
       - name: Stage container source
         run: |
           echo "IMAGE_CREATED=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_ENV"

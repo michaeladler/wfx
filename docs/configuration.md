@@ -54,6 +54,14 @@ For production deployments, it's recommended to run wfx under a service supervis
 The `share/systemd` directory provides pre-configured systemd service units.
 These units are also included in the distribution packages available with wfx releases.
 
+Debian packages enable and start `wfx.service` on installation. Its client API listens on `127.0.0.1:8080` by default; to change it, create a drop-in with `sudo systemctl edit wfx.service`:
+
+```ini
+[Service]
+ExecStart=
+ExecStart=/usr/bin/wfx --client-host=http://0.0.0.0:8080
+```
+
 ```
 systemctl enable --now wfx@foo.socket
 # multiple instances of wfx can be running at the same time, e.g.
